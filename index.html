@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja do Lobo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Loja do Lobo</div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Produtos</li>
+                <li>Contato</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <div class="lista">
+            <div class="item ativo">
+                <div class="produto-img">
+                    <img src="./img/fone.png" alt="Fone do Lobo">
+                </div>
+                <div class="conteudo">
+                    <p class="prod-tag">Novo lançamento</p>
+                    <p class="prod-nome">Fone do Lobo</p>
+                    <p class="desc">Novo fone do Lobo desenvolvido com tecnologia CEO da nvidia juntamente do chip do elon musk, voce pensa na musica e ela toca no fone</p>
+                    <button class="btn">Comprar</button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="produto-img">
+                    <img src="./img/oculos.png" alt="Óculos VR">
+                </div>
+                <div class="conteudo">
+                    <p class="prod-tag">Novo lançamento</p>
+                    <p class="prod-nome">Óculos VR</p>
+                    <p class="desc">Novo oculos super tecnologico que possui a capacidade de usar qualquer coisa no VR </p>
+                    <button class="btn">Comprar</button>
+                </div>
+            </div>
+
+            <div class="item">
+                <div class="produto-img">
+                    <img src="./img/relogio.png" alt="Relógio">
+                </div>
+                <div class="conteudo">
+                    <p class="prod-tag">Novo lançamento</p>
+                    <p class="prod-nome">Apple Watch </p>
+                    <p class="desc">Novo relogio super tecnologico que permite o usuario ver a hora atual, usar whatsapp e marcar agendamentos ou datas importantes via IA</p>
+                    <button class="btn">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="setas">
+            <button class="seta-btn" id="prev" aria-label="Anterior">
+                <!-- seu SVG da seta esquerda -->
+            </button>
+            <button class="seta-btn" id="next" aria-label="Próximo">
+                <!-- seu SVG da seta direita -->
+            </button>
+        </div>
+
+        <div class="ind">
+            <div class="numeros">01</div>
+            <div class="pontos">
+                <div class="ponto ativo"></div>
+                <div class="ponto"></div>
+                <div class="ponto"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
